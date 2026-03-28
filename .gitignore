@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.*
+
+# AI and documentation
+.claude/
+docs/
+CLAUDE.md
+AGENTS.md
+**/CLAUDE.md
+**/AGENTS.md
